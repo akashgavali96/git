@@ -1,0 +1,11 @@
+# Plain static site: no framework, package manager, or build step.
+# The repository root is published as-is.
+[build]
+  publish = "."
+  command = ""
+
+# The site has no index.html, so serve the existing page at the root URL.
+[[redirects]]
+  from = "/"
+  to = "/hello_world.html"
+  status = 200
